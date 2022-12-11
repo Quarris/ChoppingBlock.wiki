@@ -30,7 +30,7 @@ Recipe format is pretty simple:
 Key `type` has to be `choppingblock:chopping`
 
 ### Ingredient
-Key `ingredient` is an item definition, can be item or tag.
+Key `ingredient` is an item definition, can be item or tag.  
 Item Example:
 ```json
 {
