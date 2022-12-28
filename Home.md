@@ -61,3 +61,17 @@ Key `hitSound` is a `ResourceLocation` (`<namespace>:<path>`) of the sound that 
 ### Break Sound
 Key `breakSound` is a `ResourceLocation` (`<namespace>:<path>`) of the sound that plays when you do the final `hit` on the item on the block. Defaults to `minecraft:block.wood.break`.
 
+### Default Example
+```json
+{
+  "type": "choppingblock:chopping",
+  "ingredient": {
+    "tag": "minecraft:oak_logs"
+  },
+  "result": {
+    "item": "minecraft:oak_planks",
+    "count": 6
+  }
+}
+```
+
